@@ -20,9 +20,13 @@
     "@electron-forge/plugin-auto-unpack-natives": "^7.8.3",
     "@electron-forge/plugin-fuses": "^7.8.3",
     "@electron/fuses": "^1.8.0",
-    "electron": "^37.3.1"
+    "electron": "^37.3.1",
+    "nodemon": "^2.0.7"
   },
   "dependencies": {
-    "electron-squirrel-startup": "^1.0.1"
+    "electron-squirrel-startup": "^1.0.1",
+    "express": "^4.17.1",
+    "ws": "^8.2.3",
+    "dgram": "^1.0.1"
   }
 }
